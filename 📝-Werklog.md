@@ -59,6 +59,12 @@ Justus heeft voor ons het field ```likes``` toegevoegd in de API, deze staat bij
 
 ![image](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/6d1ffb1f-b343-4cb2-9c5d-3239319c37af)
 
+# 📅 XX-04-2024 | Wireflow
+
+# 📅 XX-04-2024 | UML Diagram
+
+# 📅 XX-04-2024 | UI States
+
 # 📅 XX-04-2024 | Schetsen FAQ Page
 
 # 📅 XX-04-2024 | Schetsen Contact Page
@@ -68,3 +74,21 @@ Justus heeft voor ons het field ```likes``` toegevoegd in de API, deze staat bij
 # 📅 XX-04-2024 | Bouwen Contact Page
 
 # 📅 XX-04-2024 | Bouwen Likes Systeem
+
+# 📅 XX-04-2024 | Like geven zonder refresh
+
+# 📅 XX-04-2024 | Performance
+
+# 📅 XX-04-2024 | Progressive Enhancement
+
+# 📅 XX-04-2024 | Integreren
+
+# 📅 XX-04-2024 | Testen Performance
+
+# 📅 XX-04-2024 | Testen Browsers
+
+# 📅 XX-04-2024 | Testen Devices
+
+# 📅 XX-04-2024 | Testen Toegankelijkheid
+
+# 📅 XX-04-2024 | Testen Usability
