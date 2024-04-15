@@ -1,6 +1,6 @@
 # 📅 15-04-2024 | Sprintplanning
 
-## Week 1
+## 1️⃣ Week 1
 
 ### Taken
 1. Leertaak User Experience Enhanced Website
@@ -15,7 +15,7 @@
 ### Bewijslast verzamelen
 * 19/04 2.4.2 Schetsen
 
-## Week 2
+## 2️⃣ Week 2
 
 1. Leertaak User Experience Enhanced Website
 2. Deeltaak JavaScript Fundamentals
@@ -27,7 +27,7 @@
 * 19/04 2.5.1 We <3 Web
 
 
-## Week 3
+## 3️⃣ Week 3
 
 1. Leertaak User Experience Enhanced Website
 2. Deeltaak JavaScript Fundamentals
@@ -52,3 +52,19 @@ Ook hebben we gezamenlijk een schets gemaakt hoe we data kunnen posten en welke 
 ![IMG_5053](https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/c9e2af7b-28de-4f74-93e5-49c9a2d45576)
 
 De bedoeling is dat je een like kan geven, en op die manier een initiatief kan upvoten. Justus gaat regelen dat wij een ''likes'' sring krijgen en de endpoint voor de API.
+
+# 📅 15-04-2024 | Toevoegen mogelijkheid tot likes in Directus API
+
+Justus heeft voor ons het field ```likes``` toegevoegd in de API, deze staat bij default op 0 en kunnen wij dus laten veranderen.
+
+![image](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/6d1ffb1f-b343-4cb2-9c5d-3239319c37af)
+
+# 📅 XX-04-2024 | Schetsen FAQ Page
+
+# 📅 XX-04-2024 | Schetsen Contact Page
+
+# 📅 XX-04-2024 | Bouwen FAQ Page
+
+# 📅 XX-04-2024 | Bouwen Contact Page
+
+# 📅 XX-04-2024 | Bouwen Likes Systeem
