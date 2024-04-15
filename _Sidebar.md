@@ -1,4 +1,3 @@
-```
 # 🧭 Navigation
 ## 📦 Inhoud
  
@@ -15,6 +14,5 @@
  
 ## 📝 Reflectie & Review
  
-> [✨ Review](https://github.com/itsValyria/user-experience-enhanced-website/wiki/%E2%9C%A8-Review)
+> [✨ Review](https://github.com/itsValyria/user-experience-enhanced-website/wiki/%E2%9C%A8-Review) <br>
 > [❓ Leervragen](https://github.com/itsValyria/user-experience-enhanced-website/wiki/%E2%9D%93-Leervragen)
-```
