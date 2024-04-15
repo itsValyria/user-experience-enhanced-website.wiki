@@ -41,8 +41,14 @@
 
 # 📅 15-04-2024 | Gezamenlijke bespreking en schets
 
+Vandaag zijn we samen begonnen om de instructies van deze leertaak door te lezen, de sprintplanning te bekijken en een User Story uit te kiezen. Wij hebben gekozen voor de volgende user story:
 
+```
+Als stichting of bewoner van Amsterdam West wil ik een initiatief kunnen liken.
+```
 
-We hebben gezamenlijk een schets gemaakt hoe we data kunnen posten en welke data we nodig hebben in de form. Dit ziet er zo uit:
+Ook hebben we gezamenlijk een schets gemaakt hoe we data kunnen posten en welke data we nodig hebben in de form. Dit ziet er zo uit:
 
-<img width="662" alt="image" src="https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/05634a17-1fa6-411c-b32e-1c10e6d17df0">
+![IMG_5053](https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/c9e2af7b-28de-4f74-93e5-49c9a2d45576)
+
+De bedoeling is dat je een like kan geven, en op die manier een initiatief kan upvoten. Justus gaat regelen dat wij een ''likes'' sring krijgen en de endpoint voor de API.
