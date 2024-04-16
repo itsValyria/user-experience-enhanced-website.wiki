@@ -74,6 +74,12 @@ Ik ben door Justus gewezen op het feit dat ik eigenlijk niet op de meest optimal
 ```js
 // Definieer de basis-URL voor API-verzoeken
 const baseUrl = "https://fdnd-agency.directus.app";
+
+// Haal de gegevens van de FDND Agency API op
+const fetchData = async () => {
+  const allDataAdvertisements = await fetchFromApi("/items/dh_services");
+  return allDataAdvertisements;
+};
 ``` 
 
 # 📅 16-04-2024 | POST methode naar de endpoint
