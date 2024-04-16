@@ -59,9 +59,53 @@ Justus heeft voor ons het field ```likes``` toegevoegd in de API, deze staat bij
 
 ![image](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/6d1ffb1f-b343-4cb2-9c5d-3239319c37af)
 
-# 📅 XX-04-2024 | Wireflow
+# 📅 15-04-2024 | UML Diagram
 
-# 📅 XX-04-2024 | UML Diagram
+Ik heb vandaag het UML diagram gemaakt voor deze opdracht, deze lijkt heel erg op die van de vorige opdracht maar het enige verschil is in dit geval de post route voor de likes, ook wil ik proberen deze sprint de FAQ pagina en wellicht de Contact pagina te maken.
+
+# 📅 15-04-2024 | Wireflow
+
+Ik heb vandaag een wireflow gemaakt voor de like interactie die je hebt bij de overzicht pagina met alle initiatieven! ....
+
+# 📅 16-04-2024 | RTFM by Justus
+
+Ik ben door Justus gewezen op het feit dat ik eigenlijk niet op de meest optimale manier de data fetch uit de API. Hij verwees mij naar de [documentatie](https://docs.directus.io/reference/items.html). Ik heb het nu zo gemaakt dat ik een ```const``` gebruik om een variabele aan te maken voor de ```baseUrl``` zodat mocht de link ooit veranderen, je niet de hele code aan hoeft te passen. Dit ziet er zo uit:
+
+```js
+// Definieer de basis-URL voor API-verzoeken
+const baseUrl = "https://fdnd-agency.directus.app";
+``` 
+
+# 📅 16-04-2024 | POST methode naar de endpoint
+
+Voorheen hebben we tot nu toe alleen lokaal gepost, maar nu heeft Justus voor ons posten naar de API aan gezet.. zei hij... In ieder geval, dit is mijn code! Ik maak hier een POST die de baseUrl gebruikt en daar het benodigde endpoint achter plakt. 
+
+```js
+// Post data naar de API endpoint
+      const responseFromAPI = await fetchJson(baseUrl + "/items/dh_services", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(newAdvertisement),
+      });
+```
+
+Helaas werkt het nog niet, ik ga morgen met Justus kijken waarom! Het lijkt te gaan om permission issues.
+
+![MicrosoftTeams-image](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/202066e6-a24c-4280-ba1e-5fe86bc873f9)
+
+# 📅 16-04-2024 | Like button voor initiatieven
+
+Vandaag heb ik een like button gecode voor elk initiatief op het overzicht, dit is een checkbox met de input op display none. Ik zal dus moeten testen of dit goed genoeg is voor progressive enhancement, maar voor nu werkt het--!
+
+![image](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/7ee16d6c-912c-4dce-b647-aac24e7dffa7)
+
+# 📅 16-04-2024 | Posten likes naar Directus
+
+
+
+
 
 # 📅 XX-04-2024 | UI States
 
