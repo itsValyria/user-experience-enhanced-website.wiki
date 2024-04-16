@@ -63,9 +63,13 @@ Justus heeft voor ons het field ```likes``` toegevoegd in de API, deze staat bij
 
 Ik heb vandaag het UML diagram gemaakt voor deze opdracht, deze lijkt heel erg op die van de vorige opdracht maar het enige verschil is in dit geval de post route voor de likes, ook wil ik proberen deze sprint de FAQ pagina en wellicht de Contact pagina te maken.
 
+![image](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/46a1d8a6-55d9-406b-ab26-24a24951fc20)
+
 # 📅 15-04-2024 | Wireflow
 
 Ik heb vandaag een wireflow gemaakt voor de like interactie die je hebt bij de overzicht pagina met alle initiatieven! ....
+
+![image](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/d4d05bf4-d37d-4acc-895f-b1e9abc4b344)
 
 # 📅 16-04-2024 | RTFM by Justus
 
