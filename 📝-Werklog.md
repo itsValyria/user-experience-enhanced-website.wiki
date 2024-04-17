@@ -99,6 +99,12 @@ Voorheen hebben we tot nu toe alleen lokaal gepost, maar nu heeft Justus voor on
         },
         body: JSON.stringify(newAdvertisement),
       });
+
+      // Feedback van de API
+      console.log("Response from API:", responseFromAPI);
+
+      // Fetch updated data from the API
+      allAdvertisementsData = await fetchData();
 ```
 
 Helaas werkt het nog niet, ik ga morgen met Justus kijken waarom! Het lijkt te gaan om permission issues.
@@ -111,11 +117,25 @@ Vandaag heb ik een like button gecode voor elk initiatief op het overzicht, dit 
 
 ![image](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/7ee16d6c-912c-4dce-b647-aac24e7dffa7)
 
-# 📅 16-04-2024 | Posten likes naar Directus
+# 📅 17-04-2024 | POST methode naar de endpoint
+
+Jeej! Ik heb vandaag met Justus gezeten en het posten naar de API werkt nu wel. Het lag inderdaad aan rechten, en niet aan de code.
+
+![image](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/e9d7abfb-730d-4d09-84d3-987345f1e46b)
+
+![image](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/f937e589-11f1-4c33-8971-1b96d24f30b8)
+
+# 📅 17-04-2024 | Posten likes naar Directus
 
 
 
+# 📅 17-04-2024 | Testen Cumulative Layout Shift
 
+Vandaag hadden wij een talk over cumulative lay-out shifting en hoe je dit kunt voorkomen, toevallig had ik hier zelf al over geleerd in de deeltaak [Break the Web](https://github.com/itsValyria/break-the-web). 
+
+Nou geef ik eigenlijk altijd al een height en meestal ook een width mee aan mijn images, dus ik hoefde niet veel aan te passen om een perfecte CLS score te krijgen. Winnen! Echter kwam ik er wel achter dat mijn website heel slecht scored op Largest Contentful Paint, en dit komt voornamelijk door de hero op de landing page. Gelukkig krijgen we later deze sprint uitleg over LCP van Krijn, zodat ik dit ook op kan lossen.
+
+![image](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/10ab90a4-fcce-4bb9-8453-6cbc209dfceb)
 
 # 📅 XX-04-2024 | UI States
 
