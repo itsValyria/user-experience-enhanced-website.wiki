@@ -216,15 +216,24 @@ Nou geef ik eigenlijk altijd al een height en meestal ook een width mee aan mijn
 
 ![image](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/10ab90a4-fcce-4bb9-8453-6cbc209dfceb)
 
-# 📅 XX-04-2024 | UI States
+# 📅 19-04-2024 | Schetsen FAQ Page
 
-# 📅 XX-04-2024 | Schetsen FAQ Page
+Ik heb vandaag de FAQ page geschetst, deze is eigenlijk super simpel maar vond het toch fijn om hem even te schetsen. In mijn hoofd heb ik de breakdown ook al helemaal, het worden ```detail``` elements, met daarin dus de info die je uit kan klappen. Ook stuur ik voor overige vragen door naar de contact pagina.
 
-# 📅 XX-04-2024 | Schetsen Contact Page
+![Untitled_Artwork](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/135c7ef6-d738-4b1a-9d03-e2ddb882b0bb)
+
+# 📅 19-04-2024 | Schetsen Contact Page
+
+Ook heb ik de contact pagina geschetst, die is ook heel simpel. Een image met een stukje text en een mini form ernaast met naam, e-mail en bericht. Dit is niet bedoeld on initiatieven aan te melden maar om overige vragen te stellen.
+De locatie en contant pin onder, worden 't zelfde principe als de blokjes die ik heb op de initiatief detail page, dus die ken ik al. 
+
+![Untitled_Artwork 2](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/6d640306-e1bd-4c66-b232-81dea0e8a6ee)
 
 # 📅 XX-04-2024 | Bouwen FAQ Page
 
 # 📅 XX-04-2024 | Bouwen Contact Page
+
+# 📅 XX-04-2024 | UI States
 
 # 📅 XX-04-2024 | Bouwen Likes Systeem
 
