@@ -229,6 +229,47 @@ De locatie en contant pin onder, worden 't zelfde principe als de blokjes die ik
 
 ![Untitled_Artwork 2](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/6d640306-e1bd-4c66-b232-81dea0e8a6ee)
 
+# 📅 19-04-2024 | Refactor server.js
+
+Vandaag heb ik naar aanleiding van Koop mijn server.js nog maar eens gerefactored. De belangrijkste feedback die ik kreeg was dat de ```async``` niet echt nodig was, dus deze heb ik eruit gehaald. Ook zei koop dat ik best veel aan de boilerplate heb veranderd, dat viel eigenlijk reuze mee, ik heb alleen flink wat comments weggehaald in de tussentijd.
+
+### Refactor
+
+* Weer elke line/stuk code uitgelegd met comments
+* De async weggehaald
+* De volgorde van de code een beetje aangepast.
+
+### Klein voorbeeld:
+
+```js
+// Importeer het npm pakket express uit de node_modules map
+import express from 'express'
+
+// Importeer de zelfgemaakte functie fetchJson uit de ./helpers map
+import fetchJson from './helpers/fetch-json.js'
+
+// Importeer slugify voor leesbare URLs met slug
+import slugify from "slugify";
+
+// Declare de base URL van de directus API
+const baseUrl = "https://fdnd-agency.directus.app";
+
+// Maak een nieuwe express app aan
+const app = express()
+app.use(express.json());
+app.use(express.urlencoded({ extended: true }));
+
+// Stel ejs in als template engine
+app.set('view engine', 'ejs')
+
+// Stel de map met ejs templates in
+app.set('views', './views')
+
+// Gebruik de map 'public' voor statische resources, zoals stylesheets, afbeeldingen en client-side JavaScript
+app.use(express.static('public'))
+........
+```
+
 # 📅 XX-04-2024 | Bouwen FAQ Page
 
 # 📅 XX-04-2024 | Bouwen Contact Page
