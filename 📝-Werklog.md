@@ -270,7 +270,21 @@ app.use(express.static('public'))
 ........
 ```
 
-# 📅 XX-04-2024 | Bouwen FAQ Page
+# 📅 22-04-2024 | Bouwen FAQ Page
+
+Vandaag heb ik de FAQ pagina gebouwd. Ik heb voor het bouwen gebruik gemaakt van de ```<details>``` tag. 
+
+### Voorbeeldcode
+
+```html
+    <details>
+        <summary class="faq__question">Wat is WestConnect?</summary>
+        <p class="faq__answer">WestConnect is een initiatief om mensen in de buurt met elkaar te verbinden. Het stelt gebruikers in staat om initiatieven te delen en elkaar te helpen.</p>
+    </details>
+```
+
+### Eindresultaat
+<img width="1400" alt="image" src="https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/f8e3f339-06e3-4db0-8439-c0998c29f076">
 
 # 📅 XX-04-2024 | Bouwen Contact Page
 
