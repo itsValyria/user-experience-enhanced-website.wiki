@@ -302,7 +302,11 @@ De foto op de landing pace is een probleem voor mijn LCP score, daarom moet ik g
 
 ### 46. Lazy load expensive components with IntersectionObserver and priority hints
 
-Ik wil kijken of ik lazy loading kan implementeren op bepaalde foto's/iframes!
+Ik heb op de foto's/iframes die buiten beeld staan lazy loading toegepast!
+
+```html
+<img loading="lazy" src="/assets/neighbourhood.svg" alt="Illustration of 3 houses next to each other">
+```
 
 ### 60. Do you prevent layout shifts and repaints?
 
