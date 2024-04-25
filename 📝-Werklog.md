@@ -334,6 +334,39 @@ De impact op toegankelijkheid heb ik nóg niet getest, maar dit staat wel op de 
 
 [ EEF UIT DE TOEKOMST PLAKT HIER EEN LINK ]
 
+# 📅 25-04-2024 | Partials + Content Landing Page
+
+Ik heb vandaag meer content toegevoegd aan de landing page, namelijk de 3 meest gelikede initiatieven (populairst) en de 3 nieuwste initiatieven. Deze stukjes hebben elk een eigen partial gekregen. Zo blijft de index pagina overzichtelijk.
+
+### Nieuwste initiatieven
+```ejs
+<% 
+      // Sorter services op ID van hoog naar laag, en pak alleen de eerste 3
+      services.sort((a, b) => b.id - a.id).slice(0, 3).forEach((service) => { 
+%>
+```
+
+### Populairste initiatieven
+```ejs
+<% 
+      // Sort services based op likes, aflopend, en pak alleen de eerste 3
+      services.sort((a, b) => b.likes - a.likes).slice(0, 3).forEach((service) => 
+%>
+```
+
+### Imoporteren partials
+
+```html
+    <!-- Hier worden de 3 handpicked initiatieven geinclude -->
+    <%- include('./partials/handpicked-services') %>
+
+    <!-- Hier worden de 3 populairste initiatieven geinclude -->
+    <%- include('./partials/popular-services') %>
+
+    <!-- Hier worden de 3 nieuwste initiatieven geinclude -->
+    <%- include('./partials/newest-services') %>
+```
+
 # 📅 XX-04-2024 | Bouwen Contact Page
 
 # 📅 XX-04-2024 | Loading State
