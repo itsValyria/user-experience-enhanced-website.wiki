@@ -290,6 +290,20 @@ Vandaag heb ik de FAQ pagina gebouwd. Ik heb voor het bouwen gebruik gemaakt van
 
 Vandaag hadden wij een talk van Koop over preceived performance. Wij hebben hier een link naar een [checklist](https://www.smashingmagazine.com/2021/01/front-end-performance-2021-free-pdf-checklist/) gekregen waar wij een paar items van kunnen toepassen in onze leertaak. Ik heb hier een paar van uitgekozen.
 
+### 22. Do we use responsive images for background images?
+
+JAAZEKURR! De foto op mijn landing page is namelijk een background-image. 
+
+```
+  background-image: url("/assets/background.webp");
+  background-image: image-set(
+    url("/assets/background.webp") format("webp"),
+    url("/assets/background.jpg") format("jpeg")
+  );
+```
+
+Dit stukje code vertelt de browser dat de achtergrondafbeelding zowel in WebP als in JPEG-formaat beschikbaar is. Zo kan de browser het juiste formaat kiezen afhankelijk van wat het ondersteunt :P Dus, als de browser WebP ondersteunt, gebruikt hij dat, anders valt hij terug op het goede oude JPEG.
+
 ### 23. Do We Use WebP/AVIF?
 
 De foto op de landing pace is een probleem voor mijn LCP score, daarom moet ik gaan kijken om deze te compressen. Ik heb hem omgezet naar webp en gecompressed.
