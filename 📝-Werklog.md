@@ -377,11 +377,29 @@ Eerst krijg je een pop-up: <br>
 En daarna krijg je duidelijk te zien dat het niet gelukt is, door het gebroken hartje. <br>
 ![image](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/7d196ea3-20b2-4285-8e02-38c97d7ebade)
 
-# 📅 XX-04-2024 | Bouwen Contact Page
-
 # 📅 XX-04-2024 | Loading State
 
-# 📅 XX-04-2024 | Progressive Enhancement
+Ik heb een loading state toegevoegd, dit kan je goed zien bij de initiatieven overzicht pagina. Het is gewoon een div die inlaadt, en weggehaald wordt als het ingeladen is met een beetje javascript magie. Als JS is uitgeschakelt, zal de spinner ook niet ingeladen worden. Anders zou hij voor altijd blijven spinnen... word 'ie duizelig van.
+
+![image](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/5bda7788-f968-4cd5-b2ed-ab8ee9aa6bf3)
+
+```html
+<div class="loading"></div>
+```
+
+```js
+  // Laat het laad element zien als JavaScript het doet
+  loadingElements.forEach(function (loadingElement) {
+    loadingElement.style.display = "block";
+  });
+
+  // Haal het laad element weg wanneer de DOM content geladen is
+  loadingElements.forEach(function (loadingElement) {
+    loadingElement.style.display = "none";
+  });
+```
+
+# 📅 25-04-2024 | Progressive Enhancement
 
 Ik heb naar een aantal dingen gekeken om te kijken of mijn site voldoet aan progressive enhancement.
 
@@ -402,6 +420,8 @@ Ik heb lazy loading toegepast op een paar images, echter zijn dit SVG's dus vraa
 
 ### UI States
 Voor de UI states in mijn form gebruik ik enkel CSS voor de feedback, zo ben je niet afhankelijk van client-side JavaScript. Mocht je JavaScript dus uit staan, dan krijg je alsnog feedback.
+
+# 📅 XX-04-2024 | Bouwen Contact Page
 
 # 📅 XX-04-2024 | Integreren
 
