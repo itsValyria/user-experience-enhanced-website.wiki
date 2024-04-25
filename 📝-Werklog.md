@@ -434,3 +434,5 @@ Voor de UI states in mijn form gebruik ik enkel CSS voor de feedback, zo ben je 
 # 📅 XX-04-2024 | Testen Toegankelijkheid
 
 # 📅 XX-04-2024 | Testen Usability
+
+# 📅 08-05-2024 | Sprint Review
