@@ -381,11 +381,17 @@ En daarna krijg je duidelijk te zien dat het niet gelukt is, door het gebroken h
 
 # 📅 XX-04-2024 | Loading State
 
-# 📅 XX-04-2024 | Bouwen Likes Systeem
-
 # 📅 XX-04-2024 | Performance
 
 # 📅 XX-04-2024 | Progressive Enhancement
+
+Ik heb een aantal dingen in mijn code die volgens het principe van Progressive Enhancement zijn.
+
+### Progressive Image Loading
+
+### Lazy Loading
+
+### Feature Detection
 
 # 📅 XX-04-2024 | Integreren
 
