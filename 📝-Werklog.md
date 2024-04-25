@@ -24,7 +24,7 @@
 * 26/04 Code & Design Review
 
 ### Bewijslast verzamelen
-* 19/04 2.5.1 We <3 Web
+* 26/04 2.5.1 We <3 Web
 
 
 ## 3️⃣ Week 3
