@@ -367,11 +367,19 @@ Ik heb vandaag meer content toegevoegd aan de landing page, namelijk de 3 meest 
     <%- include('./partials/newest-services') %>
 ```
 
+# 📅 25-04-2024 | Error State
+
+Als er nu iets fout gaat bij het liken van een initiatief, krijg je een foutmelding! Jeej!
+
+Eerst krijg je een pop-up: <br>
+![image](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/fa7710b2-5989-4a06-a0ef-1f95ff38b764)
+
+En daarna krijg je duidelijk te zien dat het niet gelukt is, door het gebroken hartje. <br>
+![image](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/7d196ea3-20b2-4285-8e02-38c97d7ebade)
+
 # 📅 XX-04-2024 | Bouwen Contact Page
 
 # 📅 XX-04-2024 | Loading State
-
-# 📅 XX-04-2024 | Error State
 
 # 📅 XX-04-2024 | Bouwen Likes Systeem
 
