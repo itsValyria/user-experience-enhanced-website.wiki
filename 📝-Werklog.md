@@ -381,17 +381,27 @@ En daarna krijg je duidelijk te zien dat het niet gelukt is, door het gebroken h
 
 # 📅 XX-04-2024 | Loading State
 
-# 📅 XX-04-2024 | Performance
-
 # 📅 XX-04-2024 | Progressive Enhancement
 
-Ik heb een aantal dingen in mijn code die volgens het principe van Progressive Enhancement zijn.
+Ik heb naar een aantal dingen gekeken om te kijken of mijn site voldoet aan progressive enhancement.
+
+### Een website met lagen
+Ik heb mijn website kort getest, een uitgebreide test volgt later. Dit zijn in ieder geval al punten die ik heb gevonden:
+
+* De navigatie werkt zonder Javascript. (Puur CSS!)
+* Het formulier van het POSTen van een initiatief werkt zonder JavaScript. (Server-side JS)
+* Het liken van een service werkt NIET met JavaScript, maar deze knoppen worden weggehaald als JavaScript niet werkt. (```addEventListener 'DOMContentLoaded'```)
+* Zonder CSS word de navigatie in een lijstje onder elkaar gezet op mobiel. (Geen display nones op de navigatie)
+* Zonder CSS werkt de like button nog, MAAR dan moet JavaScript wel werken. (Geen display nones op de checkbox)
 
 ### Progressive Image Loading
+Tja, ik wilde gebruik maken van progressive loading op de images op mijn site, maar ik ben er toch achter gekomen dat ik eigenlijk voornamelijk SVG's gebruik, en die zijn al heel klein. Ik heb mijn background image op de landing page al gecompressed, dit heeft de score van de site al flink omhoog gehaald.
 
 ### Lazy Loading
+Ik heb lazy loading toegepast op een paar images, echter zijn dit SVG's dus vraag ik mij af of dit een groot verschil maakt. De SVG's zijn namelijk heel klein van formaat in vergelijking met echte foto's.
 
-### Feature Detection
+### UI States
+Voor de UI states in mijn form gebruik ik enkel CSS voor de feedback, zo ben je niet afhankelijk van client-side JavaScript. Mocht je JavaScript dus uit staan, dan krijg je alsnog feedback.
 
 # 📅 XX-04-2024 | Integreren
 
