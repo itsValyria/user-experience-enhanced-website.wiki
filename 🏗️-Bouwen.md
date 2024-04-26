@@ -1,1 +1,136 @@
-#
+# 📅 16-04-2024 | RTFM by Justus
+
+Ik ben door Justus gewezen op het feit dat ik eigenlijk niet op de meest optimale manier de data fetch uit de API. Hij verwees mij naar de [documentatie](https://docs.directus.io/reference/items.html). Ik heb het nu zo gemaakt dat ik een ```const``` gebruik om een variabele aan te maken voor de ```baseUrl``` zodat mocht de link ooit veranderen, je niet de hele code aan hoeft te passen. Dit ziet er zo uit:
+
+```js
+// Definieer de basis-URL voor API-verzoeken
+const baseUrl = "https://fdnd-agency.directus.app";
+
+// Haal de gegevens van de FDND Agency API op
+const fetchData = async () => {
+  const allDataAdvertisements = await fetchFromApi("/items/dh_services");
+  return allDataAdvertisements;
+};
+``` 
+
+# 📅 16-04-2024 | POST methode naar de endpoint
+
+Voorheen hebben we tot nu toe alleen lokaal gepost, maar nu heeft Justus voor ons posten naar de API aan gezet.. zei hij... In ieder geval, dit is mijn code! Ik maak hier een POST die de baseUrl gebruikt en daar het benodigde endpoint achter plakt. 
+
+```js
+// Post data naar de API endpoint
+      const responseFromAPI = await fetchJson(baseUrl + "/items/dh_services", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(newAdvertisement),
+      });
+
+      // Feedback van de API
+      console.log("Response from API:", responseFromAPI);
+
+      // Fetch updated data from the API
+      allAdvertisementsData = await fetchData();
+```
+
+Helaas werkt het nog niet, ik ga morgen met Justus kijken waarom! Het lijkt te gaan om permission issues.
+
+![MicrosoftTeams-image](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/202066e6-a24c-4280-ba1e-5fe86bc873f9)
+
+# 📅 16-04-2024 | Like button voor initiatieven
+
+Vandaag heb ik een like button gecode voor elk initiatief op het overzicht, dit is een checkbox met de input op display none. Ik zal dus moeten testen of dit goed genoeg is voor progressive enhancement, maar voor nu werkt het--!
+
+![image](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/7ee16d6c-912c-4dce-b647-aac24e7dffa7)
+
+# 📅 17-04-2024 | POST methode naar de endpoint
+
+Jeej! Ik heb vandaag met Justus gezeten en het posten naar de API werkt nu wel. Het lag inderdaad aan rechten, en niet aan de code.
+
+![image](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/e9d7abfb-730d-4d09-84d3-987345f1e46b)
+
+![image](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/f937e589-11f1-4c33-8971-1b96d24f30b8)
+
+# 📅 17-04-2024 | Posten likes naar Directus
+
+Na veel gezwoeg en gezweet is het me gelukt, je kunt op de pagina liken en ook in directus wordt dit meteen opgeslagen. Ook heb ik het voor elkaar gekregen dat je zonder refresh de like update ziet! Dit heb ik bereikt met client-side javascript:
+
+### Client-side scripting
+Deze code voegt een eventlistener toe aan alle like checkboxes van de services. Wanneer de user een checkbox aanvinkt of uitvinkt, wordt de eventlistener geactiveerd. Bij een 'change' dus!
+
+De code haalt het ID van de service op uit de waarde van de checkbox met ```this``` en vindt vervolgens het element dat het aantal likes weergeeft. Als de checkbox is aangevinkt, wordt het aantal likes met ééntje verhoogd, anders wordt het met ééntje verlaagd.
+
+Dan wordt er een POST request naar de server gestuurd om de like bij te werken in de Directus API. Als succesvol is, wordt er niets gedaan. Als het om wat voor reden fout gaat, word er een foutmelding in de console weergegeven. Lekker handig voor het troubleshooten.
+
+```js
+// Voor elke checkbox, add eventListener change, en als hij gechanged is...
+  likeCheckboxes.forEach(function(checkbox) {
+    checkbox.addEventListener('change', async function() {
+      const serviceId = this.value;
+      const likeCount = this.parentElement.querySelector('span');
+
+      // Als de checkbox checked is, up de like count, anders eentje eraf halen!
+      if (this.checked) {
+        likeCount.textContent = parseInt(likeCount.textContent) + 1;
+      } else {
+        likeCount.textContent = parseInt(likeCount.textContent) - 1;
+      }
+
+      // Update de Like count in de Directus API
+      try {
+        const response = await fetch('/like', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify({ like_id: serviceId })
+        });
+        if (!response.ok) {
+          throw new Error('Failed to update likes count in Directus API');
+        }
+      } catch (error) {
+        console.error('Error updating likes count:', error);
+        // Hier kun je de user een error message geven.
+      }
+```
+
+### Server-side scripting
+Deze code verwerkt de POST request als een gebruiker een service liked. Het verhoogt het aantal likes voor de specifieke service, werkt dit bij in de Directus API via een PATCH request en geeft eventuele fouten terug. Als de service niet wordt gevonden, wordt er ook een fout teruggestuurd in de console!! :D
+
+```js
+// POST-route voor het liken van een service
+  app.post("/like", async function (request, response) {
+    const { like_id } = request.body;
+    console.log("Like verzoek voor service met ID:", like_id);
+    const service = allAdvertisementsData.find(
+      (service) => service.id === parseInt(like_id)
+    );
+    if (service) {
+      // Up het aantal likes voor de service
+      service.likes = (service.likes || 0) + 1;
+      // Update het aantal likes in de Directus API
+      try {
+        await fetchJson(baseUrl + `/items/dh_services/${like_id}`, {
+          method: "PATCH",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({ likes: service.likes }),
+        });
+      } catch (error) {
+        console.error(
+          "Fout bij het patchen van het aantal likes in de Directus API:",
+          error
+        );
+        // Hier kun je een fout behandelen voor de user.
+      }
+      //Laat het weten als het liken succesvol is.
+      console.log("Aantal likes bijgewerkt voor service:", service); // Log het bijgewerkte service object
+    } else {
+      // Laat het weten als de service niet gevonden is.
+      console.log("Service niet gevonden voor ID:", like_id);
+      response.status(404).send("Service niet gevonden");
+    }
+  });
+```
