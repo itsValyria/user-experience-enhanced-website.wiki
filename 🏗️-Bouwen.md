@@ -134,3 +134,108 @@ Deze code verwerkt de POST request als een gebruiker een service liked. Het verh
     }
   });
 ```
+
+# 📅 19-04-2024 | Refactor server.js
+
+Vandaag heb ik naar aanleiding van Koop mijn server.js nog maar eens gerefactored. De belangrijkste feedback die ik kreeg was dat de ```async``` niet echt nodig was, dus deze heb ik eruit gehaald. Ook zei koop dat ik best veel aan de boilerplate heb veranderd, dat viel eigenlijk reuze mee, ik heb alleen flink wat comments weggehaald in de tussentijd.
+
+### Refactor
+
+* Weer elke line/stuk code uitgelegd met comments
+* De async weggehaald
+* De volgorde van de code een beetje aangepast.
+
+### Klein voorbeeld:
+
+```js
+// Importeer het npm pakket express uit de node_modules map
+import express from 'express'
+
+// Importeer de zelfgemaakte functie fetchJson uit de ./helpers map
+import fetchJson from './helpers/fetch-json.js'
+
+// Importeer slugify voor leesbare URLs met slug
+import slugify from "slugify";
+
+// Declare de base URL van de directus API
+const baseUrl = "https://fdnd-agency.directus.app";
+
+// Maak een nieuwe express app aan
+const app = express()
+app.use(express.json());
+app.use(express.urlencoded({ extended: true }));
+
+// Stel ejs in als template engine
+app.set('view engine', 'ejs')
+
+// Stel de map met ejs templates in
+app.set('views', './views')
+
+// Gebruik de map 'public' voor statische resources, zoals stylesheets, afbeeldingen en client-side JavaScript
+app.use(express.static('public'))
+........
+```
+
+# 📅 22-04-2024 | Bouwen FAQ Page
+
+Vandaag heb ik de FAQ pagina gebouwd. Ik heb voor het bouwen gebruik gemaakt van de ```<details>``` tag. 
+
+### Voorbeeldcode
+
+```html
+    <details>
+        <summary class="faq__question">Wat is WestConnect?</summary>
+        <p class="faq__answer">WestConnect is een initiatief om mensen in de buurt met elkaar te verbinden. Het stelt gebruikers in staat om initiatieven te delen en elkaar te helpen.</p>
+    </details>
+```
+
+### Eindresultaat
+<img width="1400" alt="image" src="https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/f8e3f339-06e3-4db0-8439-c0998c29f076">
+
+# 📅 22-04-2024 | Preceived Performance
+
+Vandaag hadden wij een talk van Koop over preceived performance. Wij hebben hier een link naar een [checklist](https://www.smashingmagazine.com/2021/01/front-end-performance-2021-free-pdf-checklist/) gekregen waar wij een paar items van kunnen toepassen in onze leertaak. Ik heb hier een paar van uitgekozen.
+
+### 22. Do we use responsive images for background images?
+
+JAAZEKURR! De foto op mijn landing page is namelijk een background-image. 
+
+```
+  background-image: url("/assets/background.webp");
+  background-image: image-set(
+    url("/assets/background.webp") format("webp"),
+    url("/assets/background.jpg") format("jpeg")
+  );
+```
+
+Dit stukje code vertelt de browser dat de achtergrondafbeelding zowel in WebP als in JPEG-formaat beschikbaar is. Zo kan de browser het juiste formaat kiezen afhankelijk van wat het ondersteunt :P Dus, als de browser WebP ondersteunt, gebruikt hij dat, anders valt hij terug op het goede oude JPEG.
+
+### 23. Do We Use WebP/AVIF?
+
+De foto op de landing pace is een probleem voor mijn LCP score, daarom moet ik gaan kijken om deze te compressen. Ik heb hem omgezet naar webp en gecompressed.
+
+**Before:** <br>
+<img width="1822" alt="Screenshot 2024-04-22 at 11 27 48" src="https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/e9b2e679-d2eb-4642-b012-b575bda067a5">
+
+**After:** <br>
+<img width="1822" alt="Screenshot 2024-04-22 at 11 23 13" src="https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/31abde39-c99a-403f-8cca-d6de99e1f128">
+
+### 46. Lazy load expensive components with IntersectionObserver and priority hints
+
+Ik heb op de foto's/iframes die buiten beeld staan lazy loading toegepast!
+
+```html
+<img loading="lazy" src="/assets/neighbourhood.svg" alt="Illustration of 3 houses next to each other">
+```
+
+### 60. Do you prevent layout shifts and repaints?
+
+Door width's en heights mee te geven aan mijn images/video's/svg's is er op mijn website niet tot weinig sprake van Layout Shifts, yay!
+
+<img width="560" alt="Screenshot 2024-04-22 at 11 03 19" src="https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/7f758f88-ee6f-4522-a031-d560e82a11b9">
+
+### 76. Have you tested the impact on accessibility?
+
+De impact op toegankelijkheid heb ik nóg niet getest, maar dit staat wel op de planning. Nu wachten op Eef uit de toekomst!
+
+[ EEF UIT DE TOEKOMST PLAKT HIER EEN LINK ]
