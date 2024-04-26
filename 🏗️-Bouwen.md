@@ -239,3 +239,90 @@ Door width's en heights mee te geven aan mijn images/video's/svg's is er op mijn
 De impact op toegankelijkheid heb ik nóg niet getest, maar dit staat wel op de planning. Nu wachten op Eef uit de toekomst!
 
 [ EEF UIT DE TOEKOMST PLAKT HIER EEN LINK ]
+
+# 📅 25-04-2024 | Partials + Content Landing Page
+
+Ik heb vandaag meer content toegevoegd aan de landing page, namelijk de 3 meest gelikede initiatieven (populairst) en de 3 nieuwste initiatieven. Deze stukjes hebben elk een eigen partial gekregen. Zo blijft de index pagina overzichtelijk.
+
+### Nieuwste initiatieven
+```ejs
+<% 
+      // Sorter services op ID van hoog naar laag, en pak alleen de eerste 3
+      services.sort((a, b) => b.id - a.id).slice(0, 3).forEach((service) => { 
+%>
+```
+
+### Populairste initiatieven
+```ejs
+<% 
+      // Sort services based op likes, aflopend, en pak alleen de eerste 3
+      services.sort((a, b) => b.likes - a.likes).slice(0, 3).forEach((service) => 
+%>
+```
+
+### Imoporteren partials
+
+```html
+    <!-- Hier worden de 3 handpicked initiatieven geinclude -->
+    <%- include('./partials/handpicked-services') %>
+
+    <!-- Hier worden de 3 populairste initiatieven geinclude -->
+    <%- include('./partials/popular-services') %>
+
+    <!-- Hier worden de 3 nieuwste initiatieven geinclude -->
+    <%- include('./partials/newest-services') %>
+```
+
+# 📅 25-04-2024 | Error State
+
+Als er nu iets fout gaat bij het liken van een initiatief, krijg je een foutmelding! Jeej!
+
+Eerst krijg je een pop-up: <br>
+![image](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/fa7710b2-5989-4a06-a0ef-1f95ff38b764)
+
+En daarna krijg je duidelijk te zien dat het niet gelukt is, door het gebroken hartje. <br>
+![image](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/7d196ea3-20b2-4285-8e02-38c97d7ebade)
+
+# 📅 XX-04-2024 | Loading State
+
+Ik heb een loading state toegevoegd, dit kan je goed zien bij de initiatieven overzicht pagina. Het is gewoon een div die inlaadt, en weggehaald wordt als het ingeladen is met een beetje javascript magie. Als JS is uitgeschakelt, zal de spinner ook niet ingeladen worden. Anders zou hij voor altijd blijven spinnen... word 'ie duizelig van.
+
+![image](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/5bda7788-f968-4cd5-b2ed-ab8ee9aa6bf3)
+
+```html
+<div class="loading"></div>
+```
+
+```js
+  // Laat het laad element zien als JavaScript het doet
+  loadingElements.forEach(function (loadingElement) {
+    loadingElement.style.display = "block";
+  });
+
+  // Haal het laad element weg wanneer de DOM content geladen is
+  loadingElements.forEach(function (loadingElement) {
+    loadingElement.style.display = "none";
+  });
+```
+
+# 📅 25-04-2024 | Progressive Enhancement
+
+Ik heb naar een aantal dingen gekeken om te kijken of mijn site voldoet aan progressive enhancement.
+
+### Een website met lagen
+Ik heb mijn website kort getest, een uitgebreide test volgt later. Dit zijn in ieder geval al punten die ik heb gevonden:
+
+* De navigatie werkt zonder Javascript. (Puur CSS!)
+* Het formulier van het POSTen van een initiatief werkt zonder JavaScript. (Server-side JS)
+* Het liken van een service werkt NIET met JavaScript, maar deze knoppen worden weggehaald als JavaScript niet werkt. (```addEventListener 'DOMContentLoaded'```)
+* Zonder CSS word de navigatie in een lijstje onder elkaar gezet op mobiel. (Geen display nones op de navigatie)
+* Zonder CSS werkt de like button nog, MAAR dan moet JavaScript wel werken. (Geen display nones op de checkbox)
+
+### Progressive Image Loading
+Tja, ik wilde gebruik maken van progressive loading op de images op mijn site, maar ik ben er toch achter gekomen dat ik eigenlijk voornamelijk SVG's gebruik, en die zijn al heel klein. Ik heb mijn background image op de landing page al gecompressed, dit heeft de score van de site al flink omhoog gehaald.
+
+### Lazy Loading
+Ik heb lazy loading toegepast op een paar images, echter zijn dit SVG's dus vraag ik mij af of dit een groot verschil maakt. De SVG's zijn namelijk heel klein van formaat in vergelijking met echte foto's.
+
+### UI States
+Voor de UI states in mijn form gebruik ik enkel CSS voor de feedback, zo ben je niet afhankelijk van client-side JavaScript. Mocht je JavaScript dus uit staan, dan krijg je alsnog feedback.
