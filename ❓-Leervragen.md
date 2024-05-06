@@ -1,1 +1,1 @@
-#
+* Hoe bouw ik een form die op alle soorten browsers/devices dezelfde styling heeft?
