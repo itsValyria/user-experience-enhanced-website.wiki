@@ -421,18 +421,62 @@ Ik heb lazy loading toegepast op een paar images, echter zijn dit SVG's dus vraa
 ### UI States
 Voor de UI states in mijn form gebruik ik enkel CSS voor de feedback, zo ben je niet afhankelijk van client-side JavaScript. Mocht je JavaScript dus uit staan, dan krijg je alsnog feedback.
 
-# 📅 XX-04-2024 | Bouwen Contact Page
+# 📅 06-05-2024 | Integreren
 
-# 📅 XX-04-2024 | Integreren
+Ik heb vandaag door middel van render.com mijn website live gezet. Jeej! Bekijk de site [hier](https://user-experience-enhanced-website-iwna.onrender.com)!
 
-# 📅 XX-04-2024 | Testen Performance
+![image](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/6d41ba74-71ce-4891-8887-d3b2b49f47ac)
 
-# 📅 XX-04-2024 | Testen Browsers
+# 📅 XX-05-2024 | Testen Performance
 
-# 📅 XX-04-2024 | Testen Devices
+Ik heb vandaaag de performance van mijn website getest, dit heb ik gedaan met de Lighthouse Performance audit.
 
-# 📅 XX-04-2024 | Testen Toegankelijkheid
+# 📅 XX-05-2024 | Testen Browsers
 
-# 📅 XX-04-2024 | Testen Usability
+Ik heb vandaag mijn website met verschillende browsers getest, namelijk:
+* Chrome
+* Firefox
+* Safari
+* Edge
+
+### Chrome
+
+### Firefox
+
+### Safari
+
+### Edge
+
+# 📅 XX-05-2024 | Testen Devices
+
+Vandaag heb ik mijn website ook op verschillende devices getest, namelijk:
+
+* PC (Windows)
+* Laptop (Mac)
+* iPad (iOS)
+* iPhone (iOS)
+* Google Pixel (Android)
+
+### PC (Windows)
+
+### Laptop (Mac)
+
+### iPad (iOS)
+
+### iPhone (iOS)
+
+### Google Pixel (Android)
+
+# 📅 XX-05-2024 | Testen Toegankelijkheid
+
+Ik heb vandaag een toegankelijkheiddstest gedaan op mijn website, namelijk door een Lighthouse Accessibility audit maar ook een tab test.
+
+### Lighthouse
+
+### Tab Test
+
+# 📅 XX-05-2024 | Testen Usability
+
+Tot slot heb ik de usability van mijn website getest, dit houdt in hoe gebruikersvriendelijk de website is.
 
 # 📅 08-05-2024 | Sprint Review
