@@ -532,13 +532,13 @@ Ik heb vandaag een toegankelijkheiddstest gedaan op mijn website, namelijk door 
 
 Voordat ik begin, weet ik al dat mijn groene kleur in de huisstijl net niet AA goedgekeurd is. Hiervoor maak ik al sinds sprint 4(?) gebruik van een ```prefers-contrast``` media query. 
 
-**Home page:**
+**Home page:** <br>
 ![image](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/ef3c9c9c-fd6c-4322-a874-26393ccdbf83)
 
-**Home page:**
+**Home page:** <br>
 ![image](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/97f6b6bc-b51a-40a9-a1ea-af257d7fd260)
 
-**Formulier:**
+**Formulier:** <br>
 ![image](https://github.com/itsValyria/user-experience-enhanced-website/assets/76444716/e90b1823-2f00-45b4-a824-5eb88777e405)
 
 ### Hoe verbeter ik dit?
